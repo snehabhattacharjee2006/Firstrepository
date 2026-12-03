@@ -1,0 +1,4 @@
+# SimpleLearn AI edge functions
+
+[functions.ask-simplelearn]
+verify_jwt = false
